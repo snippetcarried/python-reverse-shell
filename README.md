@@ -1,4 +1,4 @@
-# python-reverse-shell;
+# python-reverse-shell
 
 ⚠️ **STILL IN DEVELOPMENT** — This project has bugs and incomplete features. Use at your own risk.
 
